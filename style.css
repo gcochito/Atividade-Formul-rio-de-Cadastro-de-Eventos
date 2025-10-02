@@ -1,0 +1,128 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #dcdcdc;
+}
+
+header.cabecalho {
+    width: 100%;
+    background-color: #111; 
+    color: white;           
+    padding: 60px 40px;   
+
+    
+}
+
+header.cabecalho .caixabranca {
+    max-width: 800px;
+    margin: 0 auto;
+    
+}
+
+header.cabecalho h1 {
+    margin-bottom: 0px;
+}
+
+header.cabecalho p {
+    font-size: 1rem;
+    color: #00aaff; 
+}
+
+main {
+    background-color: #e0e0e0; 
+    padding: 40px 20px;
+}
+
+section.formulario {
+    max-width: 500px;
+    margin: -80px auto 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+section.formulario h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+section.formulario input
+{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+section.formulario .apagado{
+    opacity: 0.5;
+    display: flex;
+    
+    
+}
+
+
+
+section.formulario textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+section.formulario select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: #fff;
+}
+
+section.formulario .checkbox {
+  display: flex;
+  margin-right: 450px;
+  align-items: center;
+  font-size: 15px;
+  color: #444;
+}
+
+section.formulario .data {
+  display: flex;
+  gap: 15px; 
+}
+
+
+
+.caixasalvar{
+  background: #f5f5f5; 
+  padding: 20px;
+  border-radius: 8px 8px; 
+  width: 520px; 
+  margin: 0 auto; 
+  margin-top: -10px; 
+  text-align: center;
+}
+
+button {
+    width: 100%;
+  margin-top: 18px;
+padding: 15px 40px;
+  background: #00d25b;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+   max-width: 800px;
+margin: 10 auto;
+}
+button:hover {
+  background: #00b24f;
+}
+
+
+
+

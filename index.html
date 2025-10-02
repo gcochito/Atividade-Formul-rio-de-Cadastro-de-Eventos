@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formúlario de cadastro de eventos</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="caixabranca">
+            <h1> Crie e compartilhe seu evento.</h1>
+            <p> O primeiro passo, é preencher esse <span>formulário de inscrição</span>.</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="formulario">
+            <h2>Informações do Evento</h2>
+            <hr>
+            <form>
+
+                <p>Título do evento</p>
+                <div class="apagado">
+                <p>(mínimo 8 caracteres)</p>
+                </div>
+
+                <input>
+
+                <p>Link do evento</p>
+                <div class="apagado">
+                <p>(começe com o https://)</p>
+                </div>
+                <input>
+
+                <p>Whatsapp para contato</p>
+                <div class="apagado">
+                <p>(somente números)</p>
+                </div>
+                <input>
+
+
+
+                <p>Informações extras</p>
+                <textarea ></textarea>
+                <p> Categoria </p>
+                <div>
+                <select>
+                <option value="">Tipo de evento</option>
+                </select>
+                </div>
+
+
+
+
+                <h2>Privacidade</h2>
+                <hr>
+                <p>E-mail do administrador</p>
+                <input>
+                <p>Senha de acesso para os participantes</p>
+                <input>
+                <label class="checkbox">
+                <input type="checkbox"> Evento privado
+                </label>
+                
+
+
+
+    
+                <h2> Dia e hora </h2>
+                <hr>
+                <div class="data">
+                <p>Data</p>
+                <input type="date" placeholder="Data">
+                <p>Das</p>
+                <input type="time" placeholder="Das">
+                <p>Até</p>
+                <input type="time" placeholder="Até">
+                </div>
+                </div>
+                
+            </form>
+        </section>
+        
+    
+  <div class="caixasalvar">
+    <button type="submit" aria-label="Salvar">Salvar evento</button>
+    </div>
+
+
+
+
+
+
+
+</body>
+</html>
