@@ -55,13 +55,16 @@ section.formulario input
     border-radius: 5px;
 }
 
-section.formulario .apagado{
-    opacity: 0.5;
-    display: flex;
-    
-    
+section.formulario .linha {
+  display: flex;
+  align-items: baseline; 
+  gap: 8px; 
 }
 
+section.formulario .apagado {
+  opacity: 0.50;
+  font-size: 0.9em;
+}
 
 
 section.formulario textarea {
